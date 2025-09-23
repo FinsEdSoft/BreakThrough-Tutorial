@@ -1,12 +1,362 @@
 {
   "Version": 1,
-  "Hash": "W+72MozgK6XVVm/Kc7vz40nTkons4sE93AJFNRaC6T0=",
+  "Hash": "K93z5BmU9IvHMVXL8QQaVyl/4BzEPTeYNofCjyJA7qQ=",
   "Source": "BreakThroughAPI",
   "BasePath": "_content/BreakThroughAPI",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
+  "DiscoveryPatterns": [
+    {
+      "Name": "BreakThroughAPI\\wwwroot",
+      "Source": "BreakThroughAPI",
+      "ContentRoot": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\",
+      "BasePath": "_content/BreakThroughAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\m5lizmmqyd-md5qtq269e.gz",
+      "SourceId": "BreakThroughAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/BreakThroughAPI",
+      "RelativePath": "swagger-ui/custom#[.{fingerprint=md5qtq269e}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\swagger-ui\\custom.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "djfbv8nd2v",
+      "Integrity": "l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\swagger-ui\\custom.css"
+    },
+    {
+      "Identity": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\swagger-ui\\custom.css",
+      "SourceId": "BreakThroughAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\",
+      "BasePath": "_content/BreakThroughAPI",
+      "RelativePath": "swagger-ui/custom#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "md5qtq269e",
+      "Integrity": "Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger-ui\\custom.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "swagger-ui/custom.css",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\m5lizmmqyd-md5qtq269e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001631321370"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "612"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.css",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\swagger-ui\\custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.css.gz",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\m5lizmmqyd-md5qtq269e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.md5qtq269e.css",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\m5lizmmqyd-md5qtq269e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001631321370"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "612"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "md5qtq269e"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/custom.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.md5qtq269e.css",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\wwwroot\\swagger-ui\\custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "md5qtq269e"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/custom.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Rt2Msd37VpKG2MheV3VFjTsJfwGdp9HR2tiJQIIwJP4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.md5qtq269e.css.gz",
+      "AssetFile": "C:\\Users\\Purnendu\\Documents\\FinsEdSoft\\Code\\BreakThrough Tutorial\\BreakThroughAPI\\obj\\Debug\\net9.0\\compressed\\m5lizmmqyd-md5qtq269e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Sep 2025 05:30:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "md5qtq269e"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/custom.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-l422VeBk4k2k99uXjTPI6L30DtMSprGbe/ISPkmZh8M="
+        }
+      ]
+    }
+  ]
 }

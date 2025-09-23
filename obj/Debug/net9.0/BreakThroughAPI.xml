@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BreakThroughAPI</name>
+    </assembly>
+    <members>
+        <member name="T:BreakThroughAPI.Controllers.MessagesController">
+            <summary>
+            Controller for managing user messages
+            </summary>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.MessagesController.#ctor(BreakThroughAPI.Services.IMessageService)">
+            <summary>
+            Initializes a new instance of the MessagesController
+            </summary>
+            <param name="messageService">Message service dependency</param>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.MessagesController.GetMessagesByUserId(System.String)">
+            <summary>
+            Get all messages for a specific user
+            </summary>
+            <param name="userId">The unique identifier of the user</param>
+            <returns>A collection of user messages</returns>
+            <response code="200">Returns the user's messages</response>
+            <response code="401">If the user is not authenticated</response>
+            <response code="404">If the user is not found or has no messages</response>
+            <response code="500">If there's an internal server error</response>
+        </member>
+        <member name="T:BreakThroughAPI.Controllers.UsersController">
+            <summary>
+            Controller for user management operations including registration and authentication
+            </summary>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.UsersController.RegisterUser(BreakThroughAPI.Models.DTOs.UserRegistrationDto)">
+            <summary>
+            Register a new user in the system (No authentication required)
+            </summary>
+            <param name="registrationDto">User registration details including name, email, password, gender, and timezone</param>
+            <returns>Returns the registered user information with success message</returns>
+            <response code="201">User successfully registered</response>
+            <response code="400">Invalid input data or email already exists</response>
+            <response code="500">Internal server error</response>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.UsersController.Login(BreakThroughAPI.Models.DTOs.LoginDto)">
+            <summary>
+            Authenticate user and generate JWT access token (No authentication required)
+            </summary>
+            <param name="loginDto">User login credentials (email and password)</param>
+            <returns>Returns JWT token and user information for successful authentication</returns>
+            <response code="200">Login successful, returns JWT token and user info</response>
+            <response code="400">Invalid credentials or malformed request</response>
+            <response code="500">Internal server error</response>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.UsersController.GetUserById(System.String)">
+            <summary>
+            Get user by ID
+            </summary>
+            <param name="userId">User ID</param>
+            <returns>User information</returns>
+        </member>
+        <member name="M:BreakThroughAPI.Controllers.UsersController.CheckEmailExists(System.String)">
+            <summary>
+            Check if email exists
+            </summary>
+            <param name="email">Email to check</param>
+            <returns>Boolean indicating if email exists</returns>
+        </member>
+        <member name="T:BreakThroughAPI.Models.DTOs.LoginDto">
+            <summary>
+            Data transfer object for user login
+            </summary>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.LoginDto.Email">
+            <summary>
+            User's email address
+            </summary>
+            <example>john.doe@example.com</example>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.LoginDto.Password">
+            <summary>
+            User's password
+            </summary>
+            <example>MySecurePassword123!</example>
+        </member>
+        <member name="T:BreakThroughAPI.Models.DTOs.UserRegistrationDto">
+            <summary>
+            Data transfer object for user registration
+            </summary>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.UserRegistrationDto.Name">
+            <summary>
+            User's full name
+            </summary>
+            <example>John Doe</example>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.UserRegistrationDto.Email">
+            <summary>
+            User's email address
+            </summary>
+            <example>john.doe@example.com</example>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.UserRegistrationDto.Password">
+            <summary>
+            User's password
+            </summary>
+            <example>MySecurePassword123!</example>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.UserRegistrationDto.Gender">
+            <summary>
+            User's gender
+            </summary>
+            <example>male</example>
+        </member>
+        <member name="P:BreakThroughAPI.Models.DTOs.UserRegistrationDto.Timezone">
+            <summary>
+            User's timezone
+            </summary>
+            <example>UTC</example>
+        </member>
+    </members>
+</doc>

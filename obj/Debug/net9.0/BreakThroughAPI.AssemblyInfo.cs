@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BreakThroughAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fa3de7ed240f9c2ff37ee1a8e293a5b65a8b1dd")]
 [assembly: System.Reflection.AssemblyProductAttribute("BreakThroughAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BreakThroughAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
